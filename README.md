@@ -91,16 +91,16 @@ This table was then merged into the main dataset in Power Query using a matching
   
  ### Analysis Questions This Project Answers
   
-	1.	Is the business profitable and how does its margin compare to industry benchmarks?
-	2.	Which month recorded a loss and what caused it?
-	3.	Which department generates the most revenue relative to its expenses?
-	4.	Which department carries the highest expense burden?
-	5.	How dependent is the business on its current revenue streams?
-	6.	Which expense categories are the hardest to cut and why?
-	7.	Is business activity growing year on year?
-	8.	Which cost center is spending the most?
-	9.	Which department processes the most transactions and which handles the highest value?
-	10.	How exposed is the business to foreign exchange risk?
+1. Is the business profitable and how does its margin compare to industry benchmarks?
+2. Which month recorded a loss and what caused it?
+3. Which department generates the most revenue relative to its expenses?
+4. Which department carries the highest expense burden?
+5. How dependent is the business on its current revenue streams?
+6. Which expense categories are the hardest to cut and why?
+7. Is business activity growing year on year?
+8. Which cost center is spending the most?
+9. Which department processes the most transactions and which handles the highest value?
+10. How exposed is the business to foreign exchange risk?
   
   ### Insights
   
