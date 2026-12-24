@@ -44,50 +44,50 @@ This table was then merged into the main dataset in Power Query using a matching
 ### Dashboard 1 — Financial Performance
 
 #### KPI Cards
-	∙	Total Revenue: ₦2,736,911,726
-	∙	Total Expenses: ₦1,635,447,714
-	∙	Net Profit: ₦1,101,464,012
-	∙	Profit Margin: 40%
-	∙	Gross Profit Margin: 80%
-	∙	Expense Ratio: 60%
+- Total Revenue: ₦2,736,911,726
+- Total Expenses: ₦1,635,447,714
+- Net Profit: ₦1,101,464,012
+- Profit Margin: 40%
+- Gross Profit Margin: 80%
+- Expense Ratio: 60%
   
 #### Charts Built
-	∙	Monthly Profit Trend — Line chart tracking revenue, expenses, and net profit month by month across 30 months
-	∙	Revenue vs Expense by Department — Clustered bar chart comparing revenue and expense per department
-	∙	Revenue Breakdown — Pie/donut chart showing contribution of each revenue stream
-	∙	Expense Breakdown — Pie/donut chart showing contribution of each expense category
-	∙	Transaction Distribution — Chart showing the split between revenue and expense transactions
+- Monthly Profit Trend — Line chart tracking revenue, expenses, and net profit month by month across 30 months
+- Revenue vs Expense by Department — Clustered bar chart comparing revenue and expense per department
+- Revenue Breakdown — Pie/donut chart showing contribution of each revenue stream
+- Expense Breakdown — Pie/donut chart showing contribution of each expense category
+- Transaction Distribution — Chart showing the split between revenue and expense transactions
   
 #### Slicers
 
-	∙	Year slicer (2023, 2024, 2025)
-	∙	Department slicer
-	∙	Account type slicer
+- Year slicer (2023, 2024, 2025)
+- Department slicer
+- Account type slicer
   
   #### Dashboard 2 — Operations & Activity  
 
 #### KPI Cards
 
-	∙	Total Transactions: 2,000
-	∙	Average Transaction Value: ₦2,186,180
-	∙	Active Departments: 6
-	∙	Active Cost Centers: 5
+- Total Transactions: 2,000
+- Average Transaction Value: ₦2,186,180
+- Active Departments: 6
+- Active Cost Centers: 5
   
 #### Charts Built
 
-	∙	Monthly Transaction Trend — Line chart showing transaction volume per month across 30 months
-	∙	Cost Center Spend — Bar chart comparing total spend across all five cost centers
-	∙	Transaction Value by Department — Bar chart showing total transaction value per department
-	∙	Transaction Count by Department — Bar chart showing number of transactions per department
-	∙	Total Activity Value Trend — Area/line chart showing total monthly activity value over time
-	∙	Currency Distribution — Pie chart showing the percentage split of transactions across all five currencies
+- Monthly Transaction Trend — Line chart showing transaction volume per month across 30 months
+- Cost Center Spend — Bar chart comparing total spend across all five cost centers
+- Transaction Value by Department — Bar chart showing total transaction value per department
+- Transaction Count by Department — Bar chart showing number of transactions per department
+- Total Activity Value Trend — Area/line chart showing total monthly activity value over time
+- Currency Distribution — Pie chart showing the percentage split of transactions across all five currencies
   
 #### Slicers
 
-	∙	Year slicer
-	∙	Department slicer
-	∙	Currency slicer
-	∙	Cost center slicer
+- Year slicer
+- Department slicer
+- Currency slicer
+- Cost center slicer
   
  ### Analysis Questions This Project Answers
   
